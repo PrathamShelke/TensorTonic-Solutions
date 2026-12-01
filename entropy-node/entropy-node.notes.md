@@ -1,0 +1,1 @@
+np.unique(return_counts=True) this returns no of unique value in class, count of that unique value in class as 2 variables
